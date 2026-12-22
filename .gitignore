@@ -1,0 +1,10 @@
+# Umgebung und Build
+.venv/
+__pycache__/
+build/
+dist/
+*.spec
+
+# Persoenliche Einstellungen (enthalten Geraetekennungen) und lokale Verknuepfungen
+krodosch_transfer_settings.json
+*.lnk
